@@ -4,7 +4,10 @@
 
 :root {
     --accent-colour: #B74747;
+    --accent-highlight-colour: #F8EDEA;
     --dark-accent-colour: #963838;
+    --bg-colour: #F8F6F1;
+    --button-hover-colour: #e4e3de;
 }
 
 /* =============================
@@ -13,7 +16,7 @@
 
 body {
     margin: 0;
-    background-color: #F8F6F1;
+    background-color: var(--bg-colour);
     font-family: "Inter", "Noto Sans JP", sans-serif;
 }
 
@@ -21,7 +24,7 @@ body {
     padding: 20px;
     text-align: center;
     background: #292929;
-    color: #F8F6F1;
+    color: var(--bg-colour);
 }
 
 .navbar {
@@ -30,7 +33,7 @@ body {
 
     a {
         flex: 1;
-        color: #F8F6F1;
+        color: var(--bg-colour);
         text-align: center;
         padding: 10px;
         text-decoration: none;
@@ -136,6 +139,46 @@ hfill {
     text-align: left;
     line-height: 1.6;
 
+    .tabs {
+        display: flex;
+
+        .tab-button {
+            flex: 1;
+            padding: 10px;
+            background-color: var(--bg-colour);
+            color: black;
+
+            border: 0;
+            border-bottom: 3px solid black;
+
+            transition: all 0.2s ease;
+            transition-property: background-color, border-bottom;
+
+            cursor: pointer;
+        }
+
+        .tab-button.active {
+            font-weight: 600;
+            color: var(--accent-colour);
+            border-bottom: 3px solid var(--accent-colour);
+            background-color: var(--accent-highlight-colour);
+        }
+
+        @media(hover: hover) and (pointer: fine) {
+            .tab-button:not(.active):hover {
+                background-color: var(--button-hover-colour);
+            }
+        }
+    }
+
+    .tab-panel {
+        display: none;
+    }
+
+    .tab-panel.active {
+        display: block;
+    }
+
     .intro {
         text-align: center;
         font-size: 52px;
@@ -177,10 +220,12 @@ hfill {
             transition: all 0.2s ease;
         }
 
-        td:not(.empty):hover, td:not(.empty):active {
-            background-color: #F8EDEA;
-            border-color: var(--accent-colour);
-            transform: translateY(-2px);
+        @media(hover: hover) and (pointer: fine) {
+            td:not(.empty):hover {
+                background-color: var(--accent-highlight-colour);
+                border-color: var(--accent-colour);
+                transform: translateY(-2px);
+            }
         }
 
         .kana {
