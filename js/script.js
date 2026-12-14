@@ -11,4 +11,18 @@ function showTab(tabName, button) {
 
     document.getElementById(tabName).classList.add("active");
     button.classList.add("active");
+
+    history.replaceState(null, "", "#" + tabName);
 }
+
+document.addEventListener("DOMContentLoaded", function() {
+    const tabName = window.location.hash.substring(1);
+
+    const button = document.querySelector(
+        `.tab-button[onclick*="${tabName}"]`
+    );
+
+    if (button) {
+        showTab(tabName, button);
+    }
+});
