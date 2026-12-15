@@ -21,11 +21,11 @@
 
         <div class="tabs">
             <button class="tab-button active" onclick="showTab('hiragana', this)">
-                Hiragana
+                1. Hiragana
             </button>
 
             <button class="tab-button" onclick="showTab('katakana', this)">
-                Katakana
+                2. Katakana
             </button>
 
             <button class="tab-button" onclick="showTab('dakuten', this)">
@@ -37,7 +37,7 @@
             </button>
 
             <button class="tab-button" onclick="showTab('kanji', this)">
-                Kanji
+                3. Kanji
             </button>
         </div>
 
@@ -49,7 +49,7 @@
                 </p>
 
                 <h2>The 46 Hiragana / ひらがな46文字</h2>
-                <table>
+                <table class="kana-chart">
                     <thead>
                         <tr>
                             <th class="empty"></th>
@@ -171,7 +171,7 @@
                 </p>
 
                 <h2>The 46 Katakana / カタカナ46文字</h2>
-                <table>
+                <table class="kana-chart">
                     <thead>
                         <tr>
                             <th class="empty"></th>
@@ -308,7 +308,7 @@
                 </ul>
 
                 <h2>Dakuten & Handakuten - Hiragana</h2>
-                <table>
+                <table class="kana-chart">
                     <thead>
                         <tr>
                             <th class="empty"></th>
@@ -369,7 +369,7 @@
                 </table>
 
                 <h2>Dakuten & Handakuten - Katakana</h2>
-                <table>
+                <table class="kana-chart">
                     <thead>
                         <tr>
                             <th class="empty"></th>
@@ -433,7 +433,7 @@
             <section id="small-kana" class="tab-panel">
                 <h1>Small Kana<hfill>小さい仮名</hfill></h1>
                 <p>
-                    Small kana are half-size kana characters that change pronunciation rather than representing separate syllables. Unlike full-size kana - which usually represent one <a href="https://en.wikipedia.org/wiki/Mora_(linguistics)" target="_blank">mora</a> on their own - small kana fuse with neighbouring sounds, create double consonants, or spell non-native sounds.
+                    Small kana (小さい仮名 or 小書き仮名) are half-size kana characters that change pronunciation rather than representing separate syllables. Unlike full-size kana - which usually represent one <a href="https://en.wikipedia.org/wiki/Mora_(linguistics)" target="_blank">mora</a> on their own - small kana fuse with neighbouring sounds, create double consonants, or spell non-native sounds.
                 </p>
 
                 <h2>Types of Small Kana</h2>
@@ -458,7 +458,7 @@
 
                 <h2>Small Kana - Hiragana</h2>
                 <div class="tables">
-                    <table>
+                    <table class="kana-chart">
                         <thead>
                             <tr>
                                 <th class="empty"></th>
@@ -520,7 +520,7 @@
                         </tbody>
                     </table>
 
-                    <table>
+                    <table class="kana-chart">
                         <thead>
                             <tr>
                                 <th class="empty"></th>
@@ -571,7 +571,7 @@
 
                 <h2>Small Kana - Katakana</h2>
                 <div class="tables">
-                    <table>
+                    <table class="kana-chart">
                         <thead>
                             <tr>
                                 <th class="empty"></th>
@@ -633,7 +633,7 @@
                         </tbody>
                     </table>
 
-                    <table>
+                    <table class="kana-chart">
                         <thead>
                             <tr>
                                 <th class="empty"></th>
@@ -686,8 +686,150 @@
             <section id="kanji" class="tab-panel">
                 <h1>Kanji<hfill>漢字</hfill></h1>
                 <p>
-                    TODO: Kanji is...
+                    Kanji (漢字) are characters originally derived from Chinese writing and adopted into the Japanese writing system. Unlike hiragana and katakana, which represent sounds, kanji generally represent meanings and can have multiple pronunciations.
                 </p>
+
+                <h2>Common Kanji</h2>
+                <p>
+                    Here are some common kanji that are used in everyday life:
+                </p>
+                <table class="common-kanji-table">
+                    <thead>
+                        <tr>
+                            <th>Kanji</th>
+                            <th>Alternative Style</th>
+                            <th>Meaning(s)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td class="normal-font-kanji">一</td>
+                            <td class="alt-font-kanji">一</td>
+                            <td>One</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">二</td>
+                            <td class="alt-font-kanji">二</td>
+                            <td>Two</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">三</td>
+                            <td class="alt-font-kanji">三</td>
+                            <td>Three</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">十</td>
+                            <td class="alt-font-kanji">十</td>
+                            <td>Ten</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">日</td>
+                            <td class="alt-font-kanji">日</td>
+                            <td>Sun, Day</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">月</td>
+                            <td class="alt-font-kanji">月</td>
+                            <td>Moon, Month</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">人</td>
+                            <td class="alt-font-kanji">人</td>
+                            <td>Person</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">山</td>
+                            <td class="alt-font-kanji">山</td>
+                            <td>Mountain</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">水</td>
+                            <td class="alt-font-kanji">水</td>
+                            <td>Water</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">火</td>
+                            <td class="alt-font-kanji">火</td>
+                            <td>Fire</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">木</td>
+                            <td class="alt-font-kanji">木</td>
+                            <td>Tree</td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">川</td>
+                            <td class="alt-font-kanji">川</td>
+                            <td>River</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Kanji Readings</h2>
+                <p>
+                    Kanji have different readings depending on the word and context. These readings are generally divided into two categories: <i>onyomi</i> and <i>kunyomi</i>.
+                </p>
+
+                <h3>Onyomi (音読み)</h3>
+                <p>
+                    <i>Onyomi</i> are the readings derived from Chinese pronunciations. These readings are commonly used in words containing multiple kanji. For example:
+                </p>
+                <table class="kanji-reading-table">
+                    <tr>
+                        <td class="furigana">しょく</td>
+                        <td class="furigana">じ</td>
+                    </tr>
+
+                    <tr>
+                        <td class="romaji"><i>shoku</i></td>
+                        <td class="romaji"><i>ji</i></td>
+                    </tr>
+
+                    <tr>
+                        <td class="big-character"><b>食</b></td>
+                        <td class="big-character">事</td>
+                    </tr>
+
+                    <caption>meal</caption>
+                </table>
+
+                <h3>Kunyomi (訓読み)</h3>
+                <p>
+                    <i>Kunyomi</i> are the native Japanese readings of a kanji. These readings are commonly used when a kanji appears on its own or when hiragana is attached to the end of it. For example:
+                </p>
+                <table class="kanji-reading-table">
+                    <tr>
+                        <td class="furigana">た</td>
+                        <td class="furigana">べ</td>
+                        <td class="furigana">る</td>
+                    </tr>
+
+                    <tr>
+                        <td class="romaji"><i>ta</i></td>
+                        <td class="romaji"><i>be</i></td>
+                        <td class="romaji"><i>ru</i></td>
+                    </tr>
+
+                    <tr>
+                        <td class="big-character"><b>食</b></td>
+                        <td class="big-character">べ</td>
+                        <td class="big-character">る</td>
+                    </tr>
+
+                    <caption>to eat</caption>
+                </table>
             </section>
         </div>
     </main>
