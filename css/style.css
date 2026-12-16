@@ -27,7 +27,7 @@ body {
     padding: 20px;
     text-align: center;
     background: #292929;
-    color: var(--bg-colour);
+    color: white;
 }
 
 .navbar {
@@ -36,16 +36,26 @@ body {
 
     a {
         flex: 1;
-        color: var(--bg-colour);
+        color: white;
         text-align: center;
         padding: 10px;
         text-decoration: none;
 
-        transition: background-color 0.5s ease;
+        transition: all 0.5s ease;
+        transition-property: background-color, color;
+    }
+
+    a.active {
+        font-weight: bold;
+        color: var(--accent-colour);
     }
 
     a:hover {
         background-color: var(--accent-colour);
+    }
+
+    a.active:hover {
+        color: white;
     }
 }
 
@@ -70,8 +80,7 @@ hfill {
     text-align: center;
 
     .eyebrow {
-        font-family: "Noto Sans JP", sans-serif;
-        font-size: 40px;
+        font-size: 32px;
         font-weight: 600;
         color: var(--accent-colour);
     }
@@ -81,45 +90,46 @@ hfill {
         font-size: 25px;
     }
 
-    .start-button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 25px;
-
-        background-color: var(--accent-colour);
-        color: white;
-        padding: 14px 22px;
-        border-radius: 8px;
-        text-decoration: none;
-
-        transition: background-color 0.5s ease;
-    }
-
-    .start-button:hover {
-        background-color: var(--dark-accent-colour);
-    }
-
-    .button-text {
+    .button-container {
         display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 4px;
-    }
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
 
-    .button-japanese {
-        font-family: 'Noto Sans JP', sans-serif;
-        font-size: 16px;
-        font-weight: 600;
-    }
+        a {
+            display: inline-flex;
+            flex-direction: column;
+            row-gap: 5px;
+            width: 22%;
+            padding: 14px 22px;
+            border-radius: 8px;
+            text-decoration: none;
 
-    .button-english {
-        font-size: 13px;
-        font-weight: 400;
-    }
+            transition: background-color 0.5s ease;
+        }
 
-    .button-arrow {
-        font-size: 22px;
+        .light-button {
+            background-color: white;
+            color: var(--accent-colour);
+            border: 1px solid var(--accent-colour);
+        }
+
+        .dark-button {
+            background-color: var(--accent-colour);
+            color: white;
+        }
+
+        .light-button:hover {
+            background-color: var(--accent-highlight-colour);
+        }
+
+        .dark-button:hover {
+            background-color: var(--dark-accent-colour);
+        }
+
+        .button-japanese {
+            font-weight: 600;
+        }
     }
 }
 
@@ -127,7 +137,61 @@ hfill {
     PRACTICE
 ============================= */
 
+.practice-page {
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 100px 0px;
 
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    @media (max-width: 600px) {
+        .card-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    a {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        height: 200px;
+        padding: 20px;
+        box-sizing: border-box;
+
+        border-radius: 8px;
+        text-decoration: none;
+        background-color: var(--accent-colour);
+        color: white;
+
+        transition: background-color 0.5s ease;
+
+        h2, p {
+            margin: 0;
+        }
+
+        .card-japanese {
+            font-size: 32px;
+            font-weight: 600;
+        }
+
+        .card-arrow {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+    }
+
+}
 
 /* =============================
     WRITING SYSTEMS
@@ -141,6 +205,11 @@ hfill {
     
     text-align: left;
     line-height: 1.6;
+
+    .intro {
+        text-align: center;
+        font-size: 52px;
+    }
 
     .tabs {
         display: flex;
@@ -181,11 +250,6 @@ hfill {
 
     .tab-panel.active {
         display: block;
-    }
-
-    .intro {
-        text-align: center;
-        font-size: 52px;
     }
 
     section {
