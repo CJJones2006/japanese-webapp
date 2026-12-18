@@ -1,7 +1,11 @@
 fetch("components/navbar.html")
     .then(response => response.text())
     .then(data => {
-        document.getElementById("navbar-container").innerHTML = data;
+        const navbarContainer = document.getElementById("navbar-container");
+        if (navbarContainer != null)
+            navbarContainer.innerHTML = data;
+        else
+            return;
 
         // Get the current page's filename
         const currentPage = window.location.pathname.split("/").pop();

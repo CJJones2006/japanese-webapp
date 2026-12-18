@@ -7,9 +7,10 @@
     --accent-highlight-colour: #F8EDEA;
     --dark-accent-colour: #963838;
     --bg-colour: #F8F6F1;
+    --grey-bg-color: #292929;
     --button-hover-colour: #E4E3DE;
     --table-border-colour: #EAE5DA;
-    --table-bg-colour: white;
+    --light-button-bg-colour: white;
     --romaji-colour: #666666;
 }
 
@@ -26,13 +27,13 @@ body {
 .header {
     padding: 20px;
     text-align: center;
-    background: #292929;
+    background: var(--grey-bg-color);
     color: white;
 }
 
 .navbar {
     display: flex;
-    background-color: #292929;
+    background-color: var(--grey-bg-color);
 
     a {
         flex: 1;
@@ -189,6 +190,10 @@ hfill {
             font-size: 30px;
             font-weight: bold;
         }
+
+        &:hover {
+            background-color: var(--dark-accent-colour);
+        }
     }
 
 }
@@ -285,7 +290,7 @@ hfill {
         }
         
         td {
-            background-color: var(--table-bg-colour);
+            background-color: var(--light-button-bg-colour);
             border: 1px solid var(--table-border-colour);
             border-radius: 10px;
             padding: 12px 4px;
@@ -325,7 +330,7 @@ hfill {
     .common-kanji-table {
         width: 100%;
         border: 1px solid var(--table-border-colour);
-        background-color: var(--table-bg-colour);
+        background-color: var(--light-button-bg-colour);
         border-radius: 4px;
         border-spacing: 0;
         table-layout: fixed;
@@ -371,7 +376,7 @@ hfill {
 
     .kanji-reading-table {
         border: 1px solid var(--table-border-colour);
-        background-color: var(--table-bg-colour);
+        background-color: var(--light-button-bg-colour);
         border-radius: 4px;
         border-spacing: 0;
         table-layout: fixed;
@@ -402,6 +407,72 @@ hfill {
             caption-side: bottom;
             font-style: italic;
             font-weight: 600;
+        }
+    }
+}
+
+/* =============================
+    HIRAGANA PRACTICE
+============================= */
+
+.hiragana-practice-page {
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+
+    .back-button {
+        position: absolute;
+        left: 15px;
+        top: 15px;
+        padding: 10px;
+        border-radius: 8px;
+        text-decoration: none;
+        background-color: white;
+        color: var(--accent-colour);
+        border: 1px solid var(--accent-colour);
+
+        transition: background-color 0.5s ease;
+
+        &:hover {
+            background-color: var(--accent-highlight-colour);
+        }
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    .question-card {
+        margin-top: 100px;
+        display: flex;
+        flex-direction: column;
+        border: 2px solid var(--accent-colour);
+        border-radius: 40px;
+        height: 500px;
+        padding: 20px;
+        box-sizing: border-box;
+
+        .question-header {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .kana {
+            margin-top: 50px;
+            font-size: 100px;
+            text-align: center;
+        }
+
+        .change-style-button {
+            align-self: center;
+            background-color: var(--grey-bg-color);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 8px 14px;
         }
     }
 }
