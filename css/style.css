@@ -33,10 +33,14 @@ body {
 
 .navbar {
     display: flex;
+    justify-content: center;
     background-color: var(--grey-bg-color);
 
+    flex-wrap: wrap;
+
     a {
-        flex: 1;
+        flex: 1 1 250px;
+        min-width: 0;
         color: white;
         text-align: center;
         padding: 10px;
@@ -81,27 +85,29 @@ hfill {
     text-align: center;
 
     .eyebrow {
-        font-size: 32px;
+        font-size: 2rem;
         font-weight: 600;
         color: var(--accent-colour);
     }
 
     .description {
         padding-bottom: 20px;
-        font-size: 25px;
+        font-size: 1.5rem;
     }
 
     .button-container {
         display: flex;
-        justify-content: center;
-        gap: 40px;
         flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
 
         a {
+            flex: 1 1 200px;
+            max-width: 300px;
+            min-width: 0;
             display: inline-flex;
             flex-direction: column;
             row-gap: 5px;
-            width: 22%;
             padding: 14px 22px;
             border-radius: 8px;
             text-decoration: none;
