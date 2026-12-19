@@ -224,9 +224,11 @@ hfill {
 
     .tabs {
         display: flex;
+        flex-wrap: wrap;
         
         .tab-button {
-            flex: 1;
+            flex: 1 1 100px;
+            min-width: 0;
             padding: 10px;
             font-size: medium;
             background-color: var(--bg-colour);
@@ -294,6 +296,12 @@ hfill {
             color: var(--accent-colour);
             text-align: center;
         }
+
+        @media (max-width: 600px) {
+            .vowels-header {
+                writing-mode: vertical-lr;
+            }
+        }
         
         td {
             background-color: var(--light-button-bg-colour);
@@ -327,10 +335,15 @@ hfill {
         }
     }
 
-    .tables {
+    .small-kana-tables-container {
         display: flex;
         align-items: flex-start;
         justify-content: center;
+        flex-wrap: wrap;
+
+        .kana-chart {
+            flex: 1 1 300px;
+        }
     }
 
     .common-kanji-table {
