@@ -64,6 +64,11 @@ body {
     }
 }
 
+.hyperlink {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
 /* =============================
     CUSTOM TAGS
 ============================= */
@@ -185,7 +190,7 @@ hfill {
         }
 
         .card-japanese {
-            font-size: 32px;
+            font-size: 2rem;
             font-weight: 600;
         }
 
@@ -193,7 +198,7 @@ hfill {
             position: absolute;
             bottom: 20px;
             right: 20px;
-            font-size: 30px;
+            font-size: 2rem;
             font-weight: bold;
         }
 
@@ -219,7 +224,7 @@ hfill {
 
     .intro {
         text-align: center;
-        font-size: 52px;
+        font-size: 2.5rem;
     }
 
     .tabs {
@@ -230,7 +235,7 @@ hfill {
             flex: 1 1 100px;
             min-width: 0;
             padding: 10px;
-            font-size: medium;
+            font-size: 1rem;
             background-color: var(--bg-colour);
             color: black;
             
@@ -270,17 +275,12 @@ hfill {
     }
 
     p, li {
-        font-size: larger;
+        font-size: 1.2rem;
     }
 
     .nested-list {
         line-height: 2;
         padding-bottom: 10px;
-    }
-
-    a {
-        color: var(--accent-colour);
-        text-decoration: none;
     }
 
     .kana-chart {
@@ -291,7 +291,7 @@ hfill {
         justify-self: center;
 
         th {
-            font-size: 20px;
+            font-size: 1.2rem;
             font-weight: 600;
             color: var(--accent-colour);
             text-align: center;
@@ -322,12 +322,12 @@ hfill {
 
         .kana {
             display: block;
-            font-size: 28px;
+            font-size: 1.8rem;
         }
 
         .romaji {
             display: block;
-            font-size: 16px;
+            font-size: 1rem;
         }
 
         .empty {
@@ -382,13 +382,13 @@ hfill {
         }
         
         .normal-font-kanji {
-            font-size: 30px;
+            font-size: 2rem;
         }
 
         .alt-font-kanji {
             font-family: "Noto Serif JP", serif;
 
-            font-size: 30px;
+            font-size: 2rem;
             font-weight: 500;
         }
     }
@@ -413,7 +413,7 @@ hfill {
         }
 
         .big-character {
-            font-size: 40px;
+            font-size: 2.5rem;
         }
 
         .romaji {
@@ -437,12 +437,12 @@ hfill {
 .hiragana-practice-page {
     max-width: 900px;
     width: 90%;
-    margin: 0 auto;
+    margin: 20px auto;
 
     .back-button {
-        position: absolute;
-        left: 15px;
-        top: 15px;
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
         padding: 10px;
         border-radius: 8px;
         text-decoration: none;
@@ -462,7 +462,7 @@ hfill {
     }
 
     .question-card {
-        margin-top: 100px;
+        margin-top: 50px;
         display: flex;
         flex-direction: column;
         border: 2px solid var(--accent-colour);
@@ -472,14 +472,18 @@ hfill {
         box-sizing: border-box;
 
         .question-header {
-            font-size: 30px;
+            font-size: 1.8rem;
             font-weight: bold;
         }
 
         .kana {
-            margin-top: 50px;
-            font-size: 100px;
+            margin-top: 40px;
+            font-size: 6rem;
             text-align: center;
+        }
+
+        .alt-font-kana {
+            font-family: "Noto Serif JP", serif;
         }
 
         .change-style-button {
@@ -489,9 +493,46 @@ hfill {
             border-radius: 8px;
             cursor: pointer;
             color: white;
-            font-size: 16px;
+            font-size: 0.6rem;
+            padding: 8px 14px;
+        }
+
+        .instructions {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .answer-input {
+            margin-top: 40px;
+            width: 200px;
+            align-self: center;
+            border: 2px solid black;
+            border-radius: 8px;
+            padding: 8px 14px;
+            font-size: 1rem;
+            text-align: center;
+
+            outline: none;
+        }
+
+        .submit-button {
+            margin-top: 10px;
+            width: 230px;
+            align-self: center;
+            background-color: var(--accent-colour);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+            font-size: 1rem;
             font-weight: bold;
             padding: 8px 14px;
+
+            transition: background-color 0.5s ease;
+
+            &:hover {
+                background-color: var(--dark-accent-colour);
+            }
         }
     }
 }

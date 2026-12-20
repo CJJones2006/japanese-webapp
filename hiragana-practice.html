@@ -27,16 +27,26 @@
                 Question 1
             </div>
 
-            <div class="kana">
+            <div class="kana alt-font-kana">
                 あ
             </div>
 
-            <button class="change-style-button">
+            <button onclick="changeKanaFontStyle()" class="change-style-button">
                 Change font style
+            </button>
+
+            <div class="instructions">
+                Answer with the <a href="https://en.wikipedia.org/wiki/Romanization_of_Japanese" target="_blank" class="hyperlink">romanised</a> version of the kana (e.g. for ら, type "ra")
+            </div>
+
+            <input type="text" id="answer" name="answer" class="answer-input" placeholder="Type answer">
+
+            <button class="submit-button">
+                Submit
             </button>
         </div>
     </main>
 
-    <script src="js/navbar.js"></script>
+    <script src="js/practice.js"></script>
 </body>
 </html>
