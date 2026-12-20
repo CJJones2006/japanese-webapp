@@ -18,28 +18,28 @@
 
     <main class="writing-systems-page">
         <p class="intro">
-            The three writing systems: Hiragana, Katakana, and Kanji
+            The <b>three</b> Japanese Writing Systems
         </p>
 
         <div class="tabs">
             <button class="tab-button active" onclick="showTab('hiragana', this)">
-                1. Hiragana
+                <b>1. Hiragana</b>
             </button>
 
             <button class="tab-button" onclick="showTab('katakana', this)">
-                2. Katakana
+                <b>2. Katakana</b>
             </button>
-
+            
+            <button class="tab-button" onclick="showTab('kanji', this)">
+                <b>3. Kanji</b>
+            </button>
+            
             <button class="tab-button" onclick="showTab('dakuten', this)">
                 Dakuten & Handakuten
             </button>
 
             <button class="tab-button" onclick="showTab('small-kana', this)">
                 Small Kana
-            </button>
-
-            <button class="tab-button" onclick="showTab('kanji', this)">
-                3. Kanji
             </button>
         </div>
 
@@ -285,6 +285,168 @@
                             <td class="empty">-</td>
                         </tr>
                     </tbody>
+                </table>
+            </section>
+
+            <section id="kanji" class="tab-panel">
+                <h1>Kanji<hfill>漢字</hfill></h1>
+                <p>
+                    Kanji (漢字) are characters originally derived from Chinese writing and adopted into the Japanese writing system. Unlike hiragana and katakana, which represent sounds, kanji generally represent meanings and can have multiple pronunciations.
+                </p>
+
+                <h2>Common Kanji</h2>
+                <p>
+                    Here are some common kanji that are used in everyday life:
+                </p>
+                <table class="common-kanji-table">
+                    <thead>
+                        <tr>
+                            <th>Kanji</th>
+                            <th>Alt Style</th>
+                            <th>Meaning</th>
+                            <th>Reading</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td class="normal-font-kanji">一</td>
+                            <td class="alt-font-kanji">一</td>
+                            <td>One</td>
+                            <td>いち, <i>ichi</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">二</td>
+                            <td class="alt-font-kanji">二</td>
+                            <td>Two</td>
+                            <td>に, <i>ni</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">三</td>
+                            <td class="alt-font-kanji">三</td>
+                            <td>Three</td>
+                            <td>さん, <i>san</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">十</td>
+                            <td class="alt-font-kanji">十</td>
+                            <td>Ten</td>
+                            <td>じゅう, <i>j&umacr;</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">日</td>
+                            <td class="alt-font-kanji">日</td>
+                            <td>Sun, Day</td>
+                            <td>ひ, <i>hi</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">月</td>
+                            <td class="alt-font-kanji">月</td>
+                            <td>Moon, Month</td>
+                            <td>つき, <i>tsuki</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">人</td>
+                            <td class="alt-font-kanji">人</td>
+                            <td>Person</td>
+                            <td>ひと, <i>hito</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">山</td>
+                            <td class="alt-font-kanji">山</td>
+                            <td>Mountain</td>
+                            <td>やま, <i>yama</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">水</td>
+                            <td class="alt-font-kanji">水</td>
+                            <td>Water</td>
+                            <td>みず, <i>mizu</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">火</td>
+                            <td class="alt-font-kanji">火</td>
+                            <td>Fire</td>
+                            <td>ひ, <i>hi</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">木</td>
+                            <td class="alt-font-kanji">木</td>
+                            <td>Tree</td>
+                            <td>き, <i>ki</i></td>
+                        </tr>
+
+                        <tr>
+                            <td class="normal-font-kanji">川</td>
+                            <td class="alt-font-kanji">川</td>
+                            <td>River</td>
+                            <td>かわ, <i>kawa</i></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Kanji Readings</h2>
+                <p>
+                    Kanji have different readings depending on the word and context. These readings are generally divided into two categories: <i>onyomi</i> and <i>kunyomi</i>.
+                </p>
+
+                <h3>Onyomi (音読み)</h3>
+                <p>
+                    <i>Onyomi</i> are the readings derived from Chinese pronunciations. These readings are commonly used in words containing multiple kanji. For example:
+                </p>
+                <table class="kanji-reading-table">
+                    <tr>
+                        <td class="furigana">しょく</td>
+                        <td class="furigana">じ</td>
+                    </tr>
+
+                    <tr>
+                        <td class="romaji"><i>shoku</i></td>
+                        <td class="romaji"><i>ji</i></td>
+                    </tr>
+
+                    <tr>
+                        <td class="big-character"><b>食</b></td>
+                        <td class="big-character">事</td>
+                    </tr>
+
+                    <caption>meal</caption>
+                </table>
+
+                <h3>Kunyomi (訓読み)</h3>
+                <p>
+                    <i>Kunyomi</i> are the native Japanese readings of a kanji. These readings are commonly used when a kanji appears on its own or when hiragana is attached to the end of it. For example:
+                </p>
+                <table class="kanji-reading-table">
+                    <tr>
+                        <td class="furigana">た</td>
+                        <td class="furigana">べ</td>
+                        <td class="furigana">る</td>
+                    </tr>
+
+                    <tr>
+                        <td class="romaji"><i>ta</i></td>
+                        <td class="romaji"><i>be</i></td>
+                        <td class="romaji"><i>ru</i></td>
+                    </tr>
+
+                    <tr>
+                        <td class="big-character"><b>食</b></td>
+                        <td class="big-character">べ</td>
+                        <td class="big-character">る</td>
+                    </tr>
+
+                    <caption>to eat</caption>
                 </table>
             </section>
 
@@ -683,168 +845,6 @@
                         </tbody>
                     </table>
                 </div>
-            </section>
-
-            <section id="kanji" class="tab-panel">
-                <h1>Kanji<hfill>漢字</hfill></h1>
-                <p>
-                    Kanji (漢字) are characters originally derived from Chinese writing and adopted into the Japanese writing system. Unlike hiragana and katakana, which represent sounds, kanji generally represent meanings and can have multiple pronunciations.
-                </p>
-
-                <h2>Common Kanji</h2>
-                <p>
-                    Here are some common kanji that are used in everyday life:
-                </p>
-                <table class="common-kanji-table">
-                    <thead>
-                        <tr>
-                            <th>Kanji</th>
-                            <th>Alternative Style</th>
-                            <th>Meaning(s)</th>
-                            <th>Reading (<i>kunyomi</i>)</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-                        <tr>
-                            <td class="normal-font-kanji">一</td>
-                            <td class="alt-font-kanji">一</td>
-                            <td>One</td>
-                            <td>いち, <i>ichi</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">二</td>
-                            <td class="alt-font-kanji">二</td>
-                            <td>Two</td>
-                            <td>に, <i>ni</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">三</td>
-                            <td class="alt-font-kanji">三</td>
-                            <td>Three</td>
-                            <td>さん, <i>san</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">十</td>
-                            <td class="alt-font-kanji">十</td>
-                            <td>Ten</td>
-                            <td>じゅう, <i>j&umacr;</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">日</td>
-                            <td class="alt-font-kanji">日</td>
-                            <td>Sun, Day</td>
-                            <td>ひ, <i>hi</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">月</td>
-                            <td class="alt-font-kanji">月</td>
-                            <td>Moon, Month</td>
-                            <td>つき, <i>tsuki</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">人</td>
-                            <td class="alt-font-kanji">人</td>
-                            <td>Person</td>
-                            <td>ひと, <i>hito</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">山</td>
-                            <td class="alt-font-kanji">山</td>
-                            <td>Mountain</td>
-                            <td>やま, <i>yama</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">水</td>
-                            <td class="alt-font-kanji">水</td>
-                            <td>Water</td>
-                            <td>みず, <i>mizu</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">火</td>
-                            <td class="alt-font-kanji">火</td>
-                            <td>Fire</td>
-                            <td>ひ, <i>hi</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">木</td>
-                            <td class="alt-font-kanji">木</td>
-                            <td>Tree</td>
-                            <td>き, <i>ki</i></td>
-                        </tr>
-
-                        <tr>
-                            <td class="normal-font-kanji">川</td>
-                            <td class="alt-font-kanji">川</td>
-                            <td>River</td>
-                            <td>かわ, <i>kawa</i></td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <h2>Kanji Readings</h2>
-                <p>
-                    Kanji have different readings depending on the word and context. These readings are generally divided into two categories: <i>onyomi</i> and <i>kunyomi</i>.
-                </p>
-
-                <h3>Onyomi (音読み)</h3>
-                <p>
-                    <i>Onyomi</i> are the readings derived from Chinese pronunciations. These readings are commonly used in words containing multiple kanji. For example:
-                </p>
-                <table class="kanji-reading-table">
-                    <tr>
-                        <td class="furigana">しょく</td>
-                        <td class="furigana">じ</td>
-                    </tr>
-
-                    <tr>
-                        <td class="romaji"><i>shoku</i></td>
-                        <td class="romaji"><i>ji</i></td>
-                    </tr>
-
-                    <tr>
-                        <td class="big-character"><b>食</b></td>
-                        <td class="big-character">事</td>
-                    </tr>
-
-                    <caption>meal</caption>
-                </table>
-
-                <h3>Kunyomi (訓読み)</h3>
-                <p>
-                    <i>Kunyomi</i> are the native Japanese readings of a kanji. These readings are commonly used when a kanji appears on its own or when hiragana is attached to the end of it. For example:
-                </p>
-                <table class="kanji-reading-table">
-                    <tr>
-                        <td class="furigana">た</td>
-                        <td class="furigana">べ</td>
-                        <td class="furigana">る</td>
-                    </tr>
-
-                    <tr>
-                        <td class="romaji"><i>ta</i></td>
-                        <td class="romaji"><i>be</i></td>
-                        <td class="romaji"><i>ru</i></td>
-                    </tr>
-
-                    <tr>
-                        <td class="big-character"><b>食</b></td>
-                        <td class="big-character">べ</td>
-                        <td class="big-character">る</td>
-                    </tr>
-
-                    <caption>to eat</caption>
-                </table>
             </section>
         </div>
     </main>

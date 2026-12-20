@@ -75,6 +75,11 @@ body {
 
 hfill {
     float: right;
+
+    @media (max-width: 650px) {
+        float: none;
+        display: block;
+    }
 }
 
 /* =============================
@@ -224,7 +229,7 @@ hfill {
 
     .intro {
         text-align: center;
-        font-size: 2.5rem;
+        font-size: 2rem;
     }
 
     .tabs {
@@ -272,10 +277,10 @@ hfill {
 
     section {
         padding-bottom: 50px;
-    }
 
-    p, li {
-        font-size: 1.2rem;
+        p, li {
+            font-size: 1.2rem;
+        }
     }
 
     .nested-list {
@@ -547,6 +552,9 @@ hfill {
     padding: 50px 0px;
     margin: 0 auto;
     
-    text-align: left;
     line-height: 1.6;
+
+    p, li {
+        font-size: 1.2rem;
+    }
 }
