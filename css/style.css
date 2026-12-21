@@ -1,4 +1,13 @@
 /* =============================
+    FONTS
+============================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"); /* Inter */
+@import url("https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap"); /* Edu VIC WA NT Hand */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap"); /* Noto Sans JP */
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap'); /* Smooch Sans */
+
+/* =============================
     VARIABLES
 ============================= */
 
@@ -25,10 +34,33 @@ body {
 }
 
 .header {
-    padding: 20px;
-    text-align: center;
-    background: var(--grey-bg-color);
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background: var(--accent-colour);
+    padding: 20px 30px;
     color: white;
+    
+    img {
+        grid-column: 1;
+        height: 3rem;
+    }
+
+    .website-title {
+        grid-column: 2;
+        text-align: center;
+        font-family: "Edu VIC WA NT Hand", cursive;
+        font-size: 2.5rem;
+        font-weight: 500;
+    }
+
+    .hiragana-title {
+        grid-column: 3;
+        text-align: right;
+        font-family: "Noto Serif JP";
+        font-size: 2rem;
+        font-weight: bold;
+    }
 }
 
 .navbar {
