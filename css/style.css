@@ -21,6 +21,8 @@
     --table-border-colour: #EAE5DA;
     --light-button-bg-colour: white;
     --romaji-colour: #666666;
+
+    --shadow-colour: black;
 }
 
 /* =============================
@@ -44,6 +46,8 @@ body {
     img {
         grid-column: 1;
         height: 3rem;
+
+        filter: drop-shadow(2px 2px var(--shadow-colour));
     }
 
     .website-title {
@@ -52,6 +56,8 @@ body {
         font-family: "Edu VIC WA NT Hand", cursive;
         font-size: 2.5rem;
         font-weight: 500;
+
+        text-shadow: 2px 2px var(--shadow-colour);
     }
 
     .hiragana-title {
@@ -60,6 +66,8 @@ body {
         font-family: "Noto Serif JP";
         font-size: 2rem;
         font-weight: bold;
+
+        text-shadow: 2px 2px var(--shadow-colour);
     }
 }
 
@@ -190,9 +198,16 @@ hfill {
     max-width: 900px;
     width: 90%;
     margin: 0 auto;
-    padding: 100px 0px;
+    padding: 20px 0px;
+
+    .practice-title {
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+    }
 
     .card-grid {
+        margin-top: 40px;
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
@@ -219,6 +234,8 @@ hfill {
         text-decoration: none;
         background-color: var(--accent-colour);
         color: white;
+
+        box-shadow: 5px 5px var(--shadow-colour);
 
         transition: background-color 0.5s ease;
 
@@ -494,19 +511,22 @@ hfill {
         }
     }
 
-    h1 {
-        text-align: center;
+    .practice-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 30px;
     }
 
     .question-card {
-        margin-top: 50px;
         display: flex;
         flex-direction: column;
         border: 2px solid var(--accent-colour);
         border-radius: 40px;
-        height: 500px;
         padding: 20px;
         box-sizing: border-box;
+
+        box-shadow: 0px 0px 5px var(--dark-accent-colour);
 
         .question-header {
             font-size: 1.8rem;
@@ -517,13 +537,22 @@ hfill {
             margin-top: 40px;
             font-size: 6rem;
             text-align: center;
+            line-height: 1.2;
         }
 
         .alt-font-kana {
             font-family: "Noto Serif JP", serif;
         }
 
+        .answer-text {
+            margin-top: 10px;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
         .change-style-button {
+            margin-top: 20px;
             align-self: center;
             background-color: var(--grey-bg-color);
             border: none;
@@ -550,6 +579,16 @@ hfill {
             text-align: center;
 
             outline: none;
+
+            &.correct {
+                background-color: green;
+                color: white;
+            }
+
+            &.incorrect {
+                background-color: red;
+                color: white;
+            }
         }
 
         .submit-button {
@@ -570,6 +609,30 @@ hfill {
             &:hover {
                 background-color: var(--dark-accent-colour);
             }
+        }
+
+        .next-button {
+            margin-top: 10px;
+            width: 230px;
+            align-self: center;
+            background-color: var(--accent-colour);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            padding: 8px 14px;
+
+            transition: background-color 0.5s ease;
+
+            &:hover {
+                background-color: var(--dark-accent-colour);
+            }
+        }
+
+        .hidden {
+            display: none;
         }
     }
 }

@@ -11,19 +11,22 @@
 <body>
     <main class="hiragana-practice-page">
         <a href="practice.html" class="back-button">&larr; Back to <b>Practice</b></a>
-        <h1>
-            Hiragana Practice
-            <br>
-            ひらがな練習
-        </h1>
+        <div class="practice-header">
+            <p>Hiragana Practice</p>
+            <p>ひらがな練習</p>
+        </div>
 
         <div class="question-card">
             <div class="question-header">
-                Question 1
+                Question <span class="question-number">1</span>
             </div>
 
-            <div class="kana alt-font-kana">
+            <div id="kana" class="kana alt-font-kana">
                 あ
+            </div>
+
+            <div class="answer-text hidden">
+                "<span id="romaji" class="romaji-answer">a</span>"
             </div>
 
             <button onclick="changeKanaFontStyle()" class="change-style-button">
@@ -36,8 +39,12 @@
 
             <input type="text" id="answer" name="answer" class="answer-input" placeholder="Type answer">
 
-            <button class="submit-button">
+            <button class="submit-button" onclick="checkAnswer()">
                 Submit
+            </button>
+
+            <button class="next-button hidden" onclick="displayNext()">
+                Next &rarr;
             </button>
         </div>
     </main>
