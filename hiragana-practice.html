@@ -18,14 +18,14 @@
 
         <div class="question-card">
             <div class="question-header">
-                Question <span class="question-number">1</span>
+                Question <span id="question-number">1</span>
             </div>
 
             <div id="kana" class="kana alt-font-kana">
                 あ
             </div>
 
-            <div class="answer-text hidden">
+            <div id="answer-text" class="answer-text hidden">
                 "<span id="romaji" class="romaji-answer">a</span>"
             </div>
 
@@ -37,13 +37,17 @@
                 Answer with the <a href="https://en.wikipedia.org/wiki/Romanization_of_Japanese" target="_blank" class="hyperlink">romanised</a> version of the kana (e.g. for ら, type "ra")
             </div>
 
-            <input type="text" id="answer" name="answer" class="answer-input" placeholder="Type answer">
+            <input type="text" id="answer-input" name="answer-input" class="answer-input" placeholder="Type answer">
 
-            <button class="submit-button" onclick="checkAnswer()">
+            <div id="result-text" class="result-text">
+                Correct!
+            </div>
+
+            <button id="submit-button" class="submit-button" onclick="checkAnswer()">
                 Submit
             </button>
 
-            <button class="next-button hidden" onclick="displayNext()">
+            <button id="next-button" class="next-button hidden" onclick="displayNext()">
                 Next &rarr;
             </button>
         </div>
