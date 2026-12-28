@@ -16,7 +16,42 @@
             <p>ひらがな練習</p>
         </div>
 
-        <div class="question-card">
+        <div class="options-card">
+            <div class="options-header">
+                Options
+            </div>
+
+            <section class="options-section">
+                <span class="options-section-header">Choose what to include:</span>
+                <div class="checkbox-container">
+                    <div class="options-checkbox">
+                        <input type="checkbox" name="base-hiragana-checkbox" id="base-hiragana-checkbox" class="options-checkbox">
+                        <label for="base-hiragana-checkbox">Base Hiragana Characters</label>
+                    </div>
+                    
+                    <div class="options-checkbox">
+                        <input type="checkbox" name="small-kana-checkbox" id="small-kana-checkbox" class="options-checkbox">
+                        <label for="small-kana-checkbox">Small Kana</label>
+                    </div>
+                    
+                    <div class="options-checkbox">
+                        <input type="checkbox" name="dakuten-checkbox" id="dakuten-checkbox" class="options-checkbox">
+                        <label for="dakuten-checkbox">Dakuten (゛)</label>
+                    </div>
+        
+                    <div class="options-checkbox">
+                        <input type="checkbox" name="handakuten-checkbox" id="handakuten-checkbox" class="options-checkbox">
+                        <label for="handakuten-checkbox">Handakuten (゜)</label>
+                    </div>
+                </div>
+            </section>
+
+            <button id="start-button" class="start-button" onclick="setupQuestionArray()">
+                Start Practising!
+            </button>
+        </div>
+
+        <div class="question-card hidden">
             <div class="question-header">
                 Question <span id="question-number">1</span>
             </div>
