@@ -101,6 +101,14 @@ let currentQuestion;
 
 let questionsCorrect = 0;
 
+function displayResults() {
+    document.getElementById("score-value").innerHTML = questionsCorrect;
+    document.getElementById("total-questions-value").innerHTML = questionNumber;
+
+    document.querySelector(".question-card").classList.add("hidden");
+    document.querySelector(".results-card").classList.remove("hidden");
+}
+
 /**
  * Hides answer related elements within the question card
  */
@@ -128,10 +136,7 @@ function switchToQuestionView() {
 
 function displayNext() {
     if (questions.length === 0) {
-        alert(`
-            Practice complete!
-            Score: ${questionsCorrect} / ${questionNumber}
-            `);
+        displayResults();
         return;
     }
 
